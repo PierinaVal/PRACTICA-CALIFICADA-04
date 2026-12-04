@@ -51,9 +51,8 @@ Para reproducir el análisis:
 - `correlacion.txt`: resultados de la correlación de Pearson.
 - `sesion.txt`: información de la sesión de R.
 
-8. Conclusión
+
 ### 8. Conclusión
 
 El análisis permitió identificar una asociación positiva fuerte y estadísticamente significativa entre las horas de práctica y el puntaje de estadística en los registros completos evaluados.
-El análisis permitió identificar una asociación positiva fuerte y estadísticamente significativa entre las horas de práctica con R y el puntaje de estadística en los registros completos evaluados.
 
